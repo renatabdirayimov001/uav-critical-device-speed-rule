@@ -1,8 +1,9 @@
 # Energy gap to the frontier of completed constant speeds at equal DSR, paired bootstrap (1000 resamples).
 # Usage: python energy_gap.py ../results/q1_all_results.mat
-import sys, json
+import sys, json, re
 import numpy as np, scipy.io as sio
-M=sio.loadmat(sys.argv[1],simplify_cells=True); K=[k for k in M if k[0]!='_']; print('cases',len(K))
+M=sio.loadmat(sys.argv[1],simplify_cells=True); K=sorted((k for k in M if k[0]!='_'),key=lambda k: re.sub(r'(\d)_(\d)',r'\1.\2',k)+'.mat')  # fixed order, so the resampling is repeatable
+K=list(K); print('cases',len(K))
 rng=np.random.default_rng(1); bad=0; out={}
 def gapB(X,ms,nf,idx):
     # idx: B x n ; frontier of completed constant speeds; returns B x len(ms)
