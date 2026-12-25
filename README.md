@@ -46,7 +46,7 @@ python paired_differences.py ../results/q1_all_results.mat
 
 ## Measured data
 
-The part `flights` needs `measured_flights.csv`, which is **not included**: it is derived from AERPAW Dataset-18 (public, https://doi.org/10.5061/dryad.wh70rxx06) and AERPAW Dataset-24, which has no public release that we know of. Without the file this part is skipped and 43 of the 52 cases are computed. The results of this part are in `results/`. The measured values themselves are removed from the results file.
+The part `flights` needs `measured_flights.csv`, which is **not included**: it is derived from AERPAW Dataset-18 (public, https://doi.org/10.5061/dryad.wh70rxx06) and AERPAW Dataset-24 (Dryad identifier 10.5061/dryad.6wwpzgnbd, assigned but not yet released on 25 December 2026; the data can be requested from its authors). Without the file this part is skipped and 43 of the 52 cases are computed. The results of this part are in `results/`. The measured values themselves are removed from the results file.
 
 The file has 1293 rows (5 m steps along the route) and 18 columns: for each of six cases, the residual in dB of learning flight 1, learning flight 2 and the test flight after the distance trend is removed.
 
