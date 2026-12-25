@@ -4,6 +4,9 @@ type: software
 title: "Critical-device speed rule with guaranteed route completion for UAV-assisted IoT data collection: simulation code and results"
 version: 1.0.0
 license: MIT
+doi: 10.5281/zenodo.25622395
+date-released: 2026-12-25
+repository-code: "https://github.com/renatabdirayimov001/uav-critical-device-speed-rule"
 authors:
   - family-names: Abdirayimov
     given-names: Renat

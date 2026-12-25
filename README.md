@@ -1,5 +1,7 @@
 # Critical-device speed rule for UAV-assisted IoT data collection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622395.svg)](https://doi.org/10.5281/zenodo.25622395)
+
 MATLAB simulation code, trained networks and results for the manuscript "A Critical-Device Speed Rule With Guaranteed Route Completion for UAV-Assisted IoT Data Collection".
 
 A UAV flies a fixed 2 km route and collects packets from 100 ground devices. In each 50 m segment the rule sets the highest speed that the most demanding reachable device ahead still allows. An energy guard keeps enough battery to finish the route when the wind speed stays within a known bound.
@@ -47,6 +49,10 @@ python paired_differences.py ../results/q1_all_results.mat
 The part `flights` needs `measured_flights.csv`, which is **not included**: it is derived from AERPAW Dataset-18 (public, https://doi.org/10.5061/dryad.wh70rxx06) and AERPAW Dataset-24, which has no public release that we know of. Without the file this part is skipped and 43 of the 52 cases are computed. The results of this part are in `results/`. The measured values themselves are removed from the results file.
 
 The file has 1293 rows (5 m steps along the route) and 18 columns: for each of six cases, the residual in dB of learning flight 1, learning flight 2 and the test flight after the distance trend is removed.
+
+## Citation
+
+R. Abdirayimov, "Critical-device speed rule with guaranteed route completion for UAV-assisted IoT data collection: simulation code and results," version 1.0.0, Zenodo, 2026. https://doi.org/10.5281/zenodo.25622395
 
 ## License
 
